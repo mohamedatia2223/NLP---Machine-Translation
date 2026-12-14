@@ -1,11 +1,9 @@
 {
-    "max_english_length": 15,
-    "max_french_length": 22,
-    "start_token": "startseq",
-    "end_token": "endseq",
-    "models": {
-        "Deep GRU Seq2Seq": "deep_gru_seq2seq_model.h5",
-        "Bidirectional GRU Seq2Seq": "bidirectional_gru_seq2seq_model.h5",
-        "GRU with Attention": "gru_with_attention_model.h5"
-    }
+  "max_english_length": 15,
+  "max_french_length": 22,
+  "start_token": "startseq",
+  "end_token": "endseq",
+  "models": {
+    "GRU with Attention": "gru_with_attention.keras"
+  }
 }
