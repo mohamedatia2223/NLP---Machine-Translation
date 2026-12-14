@@ -1,5 +1,3 @@
-"""Train the GRU with Attention model from the notebook and export app artifacts."""
-
 from __future__ import annotations
 
 import json
